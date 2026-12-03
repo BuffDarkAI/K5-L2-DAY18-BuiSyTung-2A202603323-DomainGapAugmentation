@@ -1,0 +1,83 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Từ thu1 dán thêm người cắt từ simulator vào bản sao ảnh thật để cải thiện lớp person.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 3
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 30
+  },
+  "device": "0",
+  "train_seconds": 75,
+  "labels": "fc9f1de9e1f6",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 11,
+        "fp": 15,
+        "ap50": 29.5,
+        "recall": 44.0,
+        "precision": 42.3
+      },
+      "car": {
+        "support": 100,
+        "tp": 61,
+        "fp": 20,
+        "ap50": 64.8,
+        "recall": 61.0,
+        "precision": 75.3
+      },
+      "all": {
+        "support": 125,
+        "tp": 72,
+        "fp": 35,
+        "ap50": 47.1,
+        "recall": 57.6,
+        "precision": 67.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.9,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 3,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 94.1
+      }
+    }
+  }
+}

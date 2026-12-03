@@ -1,0 +1,16 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Từ thu1 dán thêm người cắt từ simulator vào bản sao ảnh thật để cải thiện lớp person."
+}
